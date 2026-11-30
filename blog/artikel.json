@@ -194,5 +194,16 @@
     "kategorie": "KI im Mittelstand",
     "datum": "2026-11-30",
     "kernsatz": "Kompetenz entsteht mit dem KI-Einsatz, aber nicht von allein."
+  },
+  {
+    "slug": "microsoft-copilot-was-er-kann",
+    "typ": "artikel",
+    "quelle": "md",
+    "titel": "Weiß Microsoft Copilot, was in unserer Firma steckt?",
+    "beschreibung": "Microsoft erklärt in der eigenen Dokumentation, wie Copilot arbeitet und woraus er antwortet. Was das für Ihre Firma heißt.",
+    "teaser": "Microsofts eigene Dokumentation zeigt, welche Copilot-Stufe auf welche Daten zugreift, und was das für Ihre Firma heißt.",
+    "kategorie": "KI im Mittelstand",
+    "datum": "2026-11-30",
+    "kernsatz": "Entscheidend ist nicht, was eine KI kann. Entscheidend ist, worauf sie zugreift."
   }
 ]
