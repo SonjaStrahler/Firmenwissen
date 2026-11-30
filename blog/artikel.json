@@ -183,5 +183,16 @@
     "kategorie": "Förderung & Finanzierung",
     "datum": "2026-11-24",
     "kernsatz": "Gefördert werden Beratungskosten bis zu einem maximalen Wert von 3.500 €."
+  },
+  {
+    "slug": "ki-fuer-wenig-technikaffine-teams",
+    "typ": "artikel",
+    "quelle": "md",
+    "titel": "Schaffen auch wenig technikaffine Leute den Umstieg auf KI?",
+    "beschreibung": "Laut Bitkom-Studie von 2026 halten Firmen mit KI ihre Leute fast dreimal so oft für kompetent. Was das für Firmen mit wenig technikaffinen Mitarbeitern heißt.",
+    "teaser": "Was eine neue Zahl aus der Bitkom-Studie über Ihre Belegschaft verrät, bevor Sie das erste Mal mit KI anfangen.",
+    "kategorie": "KI im Mittelstand",
+    "datum": "2026-11-30",
+    "kernsatz": "Kompetenz entsteht mit dem KI-Einsatz, aber nicht von allein."
   }
 ]
