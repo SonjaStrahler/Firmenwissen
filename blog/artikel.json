@@ -216,5 +216,16 @@
     "kategorie": "KI im Mittelstand",
     "datum": "2026-11-30",
     "kernsatz": "KI wird von Unternehmen als Ergänzung bewertet, nicht als Ersatz."
+  },
+  {
+    "slug": "medgemma-2-google-offene-ki-medizin",
+    "typ": "artikel",
+    "quelle": "md",
+    "titel": "Google öffnet eine Medizin-KI: Was das für den Mittelstand heißt",
+    "beschreibung": "Google stellt MedGemma 2 als offenes Modell bereit. Warum eine offene KI mehr Kontrolle bringt und was das für Ihr Firmenwissen bedeutet.",
+    "teaser": "Google stellt eine Medizin-KI zum Herunterladen bereit. Was dieser Schritt über die Zukunft offener KI verrät.",
+    "kategorie": "KI im Mittelstand",
+    "datum": "2026-12-04",
+    "kernsatz": "Eine offene KI gehört dem, der sie einsetzt."
   }
 ]
