@@ -249,5 +249,16 @@
     "kategorie": "Wissenstransfer",
     "datum": "2026-12-07",
     "kernsatz": "Ein Chef, der ausfällt, hinterlässt eine Firma, die seine Antworten nicht kennt."
+  },
+  {
+    "slug": "kid-live-werkstatt-ki-umsetzen",
+    "typ": "artikel",
+    "quelle": "md",
+    "titel": "Einen Tag KI bauen statt reden: Was bringt die KID-Live-Werkstatt?",
+    "beschreibung": "Ein Umsetzungstag von Team handwerk-digital im Januar 2027: Was dort passiert, was er kostet und was danach bleibt.",
+    "teaser": "Ein Tag, an dem Sie an Ihrem eigenen KI-Projekt arbeiten statt über KI zu reden. Was die KID-Live-Werkstatt bietet und wofür sie taugt.",
+    "kategorie": "KI im Mittelstand",
+    "datum": "2026-12-09",
+    "kernsatz": "Ehrlich begrenzt schlägt leise falsch."
   }
 ]
