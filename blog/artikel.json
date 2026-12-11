@@ -260,5 +260,16 @@
     "kategorie": "KI im Mittelstand",
     "datum": "2026-12-09",
     "kernsatz": "Ehrlich begrenzt schlägt leise falsch."
+  },
+  {
+    "slug": "ki-datenschutzkonform-nutzen-dsk",
+    "typ": "artikel",
+    "quelle": "md",
+    "titel": "Darf ich KI im Betrieb nutzen, ohne Ärger mit dem Datenschutz?",
+    "beschreibung": "Die Datenschutzkonferenz hat 2024 eine Orientierungshilfe veröffentlicht. Was Sie daraus für Ihre Firma mitnehmen.",
+    "teaser": "Die deutschen Datenschutzbehörden haben eine Checkliste veröffentlicht. So nutzen Sie sie für Ihre Firma.",
+    "kategorie": "Datenschutz & Recht",
+    "datum": "2026-12-11",
+    "kernsatz": "Entscheidend ist, was Sie als Verantwortlicher vorher klären."
   }
 ]
