@@ -271,5 +271,16 @@
     "kategorie": "Datenschutz & Recht",
     "datum": "2026-12-11",
     "kernsatz": "Entscheidend ist, was Sie als Verantwortlicher vorher klären."
+  },
+  {
+    "slug": "ki-persistent-mode-chatgpt",
+    "typ": "artikel",
+    "quelle": "md",
+    "titel": "Eine KI, die weiterarbeitet, auch wenn Sie nicht zusehen",
+    "beschreibung": "ChatGPT bekommt einen Modus, in dem die KI eine Aufgabe über lange Zeit verfolgt. Was das für den Mittelstand heißt.",
+    "teaser": "OpenAI hat einen Modus vorgestellt, in dem die KI an einem Ziel dranbleibt. Was Sie davon haben und was Sie dafür brauchen.",
+    "kategorie": "KI im Mittelstand",
+    "datum": "2026-12-14",
+    "kernsatz": "Eine KI, die weiterarbeitet, braucht ein klares Ziel und eine klare Grenze."
   }
 ]
